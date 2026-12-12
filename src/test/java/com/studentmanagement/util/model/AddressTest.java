@@ -1,5 +1,8 @@
-package com.studentmanagement.model;
+package com.studentmanagement.util.model;
 
+import com.studentmanagement.model.Address;
+import com.studentmanagement.model.Province;
+import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -7,7 +10,7 @@ class AddressTest {
 
     @Test
     void testValidPostalCode() {
-        assertTrue(Address.isPostalCodeValid("A1B2C3"));
+        Assertions.assertTrue(Address.isPostalCodeValid("A1B2C3"));
     }
 
     @Test
