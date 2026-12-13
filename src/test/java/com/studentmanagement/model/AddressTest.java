@@ -1,4 +1,4 @@
-package com.studentmanagement.util.model;
+package com.studentmanagement.model;
 
 import com.studentmanagement.model.Address;
 import com.studentmanagement.model.Province;

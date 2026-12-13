@@ -1,6 +1,6 @@
-package com.studentmanagement.util.util;
+package com.studentmanagement.util;
 
-import com.studentmanagement.util.Util;
+import com.studentmanagement.Util;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;

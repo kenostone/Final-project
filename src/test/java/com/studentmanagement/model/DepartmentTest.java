@@ -1,4 +1,4 @@
-package com.studentmanagement.util.model;
+package com.studentmanagement.model;
 import com.studentmanagement.model.Department;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;

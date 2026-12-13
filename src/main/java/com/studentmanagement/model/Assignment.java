@@ -1,4 +1,3 @@
-
 package com.studentmanagement.model;
 
 import lombok.Getter;

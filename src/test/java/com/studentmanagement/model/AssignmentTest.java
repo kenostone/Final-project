@@ -1,6 +1,7 @@
 
 package com.studentmanagement.model;
 
+import com.studentmanagement.model.Assignment;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;

@@ -1,6 +1,6 @@
 package com.studentmanagement.model;
 
-import com.studentmanagement.util.Util;
+import com.studentmanagement.Util;
 import lombok.Getter;
 import lombok.ToString;
 import lombok.EqualsAndHashCode;

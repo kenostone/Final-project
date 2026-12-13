@@ -1,4 +1,4 @@
-package com.studentmanagement.util;
+package com.studentmanagement;
 public class Util {
 
     public static String toTitleCase(String str) {
