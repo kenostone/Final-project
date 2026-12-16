@@ -1,0 +1,94 @@
+
+classDiagram
+    class Address {
+        -int streetNo
+        -String street
+        -String city
+        -Province province
+        -String postalCode
+        +isPostalCodeValid(String) bool
+    }
+
+    class Province {
+        <<enumeration>>
+        AB
+        BC
+        MB
+        NB
+        NL
+        NS
+        NT
+        NU
+        ON
+        PE
+        QC
+        SK
+        YT
+    }
+
+    class Department {
+        -String departmentId
+        -String departmentName
+        -int nextId
+    }
+
+    class Student {
+        -String studentId
+        -String studentName
+        -Gender gender
+        -Address address
+        -Department department
+        -List~Course~ registeredCourses
+        -int nextId
+        +registerCourse(Course) void
+        +dropCourse(Course) void
+        +toSimplifiedString() String
+    }
+
+    class Gender {
+        <<enumeration>>
+        MALE
+        FEMALE
+    }
+
+    class Course {
+        -String courseId
+        -String courseName
+        -int credits
+        -Department department
+        -List~Assignment~ assignments
+        -List~Student~ registeredStudents
+        -List~Integer~ finalScores
+        -int nextId
+        +isAssignmentWeightValid() bool
+        +registerStudent(Student) void
+        +dropStudent(Student) void
+        +calcStudentsAverage() int[]
+        +addAssignment(Assignment) void
+        +generateScores() void
+        +displayScores() void
+        +toSimplifiedString() String
+    }
+
+    class Assignment {
+        -String assignmentId
+        -String assignmentName
+        -double weight
+        -List~Integer~ scores
+        -int nextId
+        +calcAssignmentAvg() double
+        +generateRandomScores() void
+    }
+
+    class Util {
+        <<utility>>
+        +toTitleCase(String) String
+    }
+
+    Address --> Province
+    Student --> Gender
+    Student --> Address
+    Student --> Department
+    Student "many" --> "many" Course : registers
+    Course --> Department
+    Course "1" --> "many" Assignment
